@@ -1,0 +1,105 @@
+Work item ID,Work Type,Summary,Epic Name,Parent ID,createdO,Duration (min),End Time,Priority,Assignee,Labels,Description
+GEO-1,Epic,GeoAssist - MVP Interventions techniques de proximité,,,2025-01-06 09:30,0,—,High,Team,epic,"MVP complet: auth, secteurs, sites, signalements, proximité, suivi, journal, stats"
+GEO-2,Epic,Organisation & Gestion de projet,,,2025-01-06 09:30,0,—,High,Team,epic,"JIRA, Figma, UML, Git, README, .env, seed"
+GEO-3,Epic,Backend API REST,,,2025-01-06 09:30,0,—,High,Team,epic,Express/Mongoose/JWT/GeoJSON/agrégations/tests
+GEO-4,Epic,Frontend React Client,,,2025-01-06 09:30,0,—,Medium,Team,epic,"Espace client: sites, signalements, journal, stats"
+GEO-5,Epic,Frontend React Technicien,,,2025-01-06 09:30,0,—,Medium,Team,epic,"Espace technicien: dispo, position, recherche, suivi"
+GEO-6,Story,Initialiser le dépôt Git et la structure monorepo,GEO-2,GEO-2,2025-01-06 09:30,45,10:15,High,Dev,repo,"README, .gitignore, dossiers server/ client/"
+GEO-7,Task,Créer le dépôt GitHub + branches (main/dev/feature),GEO-2,GEO-6,2025-01-06 09:30,20,09:50,High,Dev,git,Protection de main
+GEO-8,Task,Configurer .gitignore et conventions de commit,GEO-2,GEO-6,2025-01-06 09:53,10,10:03,Medium,Dev,git,Conventional Commits
+GEO-9,Task,Créer squelette server/ et client/,GEO-2,GEO-6,2025-01-06 10:06,15,10:21,High,Dev,repo,"npm init, Vite React"
+GEO-10,Sub-task,Configurer ESLint + Prettier,GEO-2,GEO-9,2025-01-06 10:24,6,10:30,Low,Dev,lint,—
+GEO-11,Story,Configurer JIRA (Epics, US, Tasks) et liaison GitHub,GEO-2,GEO-2,2025-01-06 11:03,40,11:43,High,PO,jira,Board + automatisation
+GEO-12,Task,Créer Epics et User Stories (US01–US13),GEO-2,GEO-11,2025-01-06 11:03,20,11:23,High,PO,jira,—
+GEO-13,Task,Lier JIRA ↔ GitHub + règle d'automatisation,GEO-2,GEO-11,2025-01-06 11:27,16,11:43,Medium,Dev,jira,Transition auto sur PR
+GEO-14,Story,Concevoir diagrammes UML,GEO-2,GEO-2,2025-01-06 11:47,45,12:32,Medium,Dev,uml,Classes + cas d'utilisation
+GEO-15,Task,Diagramme de classes UML,GEO-2,GEO-14,2025-01-06 11:47,25,12:12,Medium,Dev,uml,4 collections
+GEO-16,Task,Diagramme de cas d'utilisation UML,GEO-2,GEO-14,2025-01-06 12:16,16,12:32,Medium,Dev,uml,Client/Technicien
+GEO-17,Story,Maquette Figma des interfaces principales,GEO-2,GEO-2,2025-01-06 13:30,60,14:30,Medium,Design,figma,Client + Technicien
+GEO-18,Task,Maquette espace Client,GEO-2,GEO-17,2025-01-06 13:30,30,14:00,Medium,Design,figma,Sites/Signalements/Stats
+GEO-19,Task,Maquette espace Technicien,GEO-2,GEO-17,2025-01-06 14:04,26,14:30,Medium,Design,figma,Carte/Recherche/Suivi
+GEO-20,Story,Configuration projet backend (Express env DB),GEO-3,GEO-3,2025-01-06 14:34,90,16:04,High,Dev,backend,—
+GEO-21,Task,Initialiser Express + middlewares + gestion erreurs centralisée,GEO-3,GEO-20,2025-01-06 14:34,30,15:04,High,Dev,backend,400/401/403/404/409
+GEO-22,Task,Connexion Mongoose + .env.example,GEO-3,GEO-20,2025-01-06 15:08,20,15:28,High,Dev,backend,—
+GEO-23,Task,"Modèles Mongoose (User, Secteur, Site, Intervention)",GEO-3,GEO-20,2025-01-06 15:32,32,16:04,High,Dev,backend,"GeoJSON Point, index 2dsphere"
+GEO-24,Story,Authentification JWT (US01),GEO-3,GEO-3,2025-01-06 16:08,70,17:18,High,Dev,auth,—
+GEO-25,Task,Hash bcrypt + POST /api/auth/login,GEO-3,GEO-24,2025-01-06 16:08,25,16:33,High,Dev,auth,—
+GEO-26,Task,GET /api/auth/me + middleware JWT/rôle,GEO-3,GEO-24,2025-01-06 16:37,25,17:02,High,Dev,auth,Protection routes
+GEO-27,Sub-task,Validation e-mail normalisé unique,GEO-3,GEO-25,2025-01-06 17:06,12,17:18,Medium,Dev,validation,—
+GEO-28,Story,Script d'initialisation (seed) données,GEO-3,GEO-3,2025-01-07 09:30,60,10:30,High,Dev,seed,2 clients/2 tech/3 secteurs/6 sites/10 interventions
+GEO-29,Task,Seed Users + Secteurs,GEO-3,GEO-28,2025-01-07 09:30,25,09:55,High,Dev,seed,—
+GEO-30,Task,Seed Sites géolocalisés + Interventions statuts variés,GEO-3,GEO-28,2025-01-07 09:59,31,10:30,High,Dev,seed,Coordonnées testables
+GEO-31,Story,API Secteurs et Sites (US02–US04),GEO-3,GEO-3,2025-01-07 11:03,85,12:28,High,Dev,sites,—
+GEO-32,Task,GET /api/secteurs (filtre actif),GEO-3,GEO-31,2025-01-07 11:03,15,11:18,High,Dev,secteurs,—
+GEO-33,Task,GET/POST /api/sites + appartenance client,GEO-3,GEO-31,2025-01-07 11:22,30,11:52,High,Dev,sites,—
+GEO-34,Task,"PATCH /api/sites/{id} (nom/adresse, point figé)",GEO-3,GEO-31,2025-01-07 11:56,20,12:16,High,Dev,sites,—
+GEO-35,Sub-task,"Validation GeoJSON Point [lng,lat] bornes",GEO-3,GEO-33,2025-01-07 12:20,8,12:28,High,Dev,geo,—
+GEO-36,Story,API Signalements / Interventions (US05–US06),GEO-3,GEO-3,2025-01-07 13:30,90,15:00,High,Dev,interventions,—
+GEO-37,Task,"POST /api/interventions (201, secteur actif)",GEO-3,GEO-36,2025-01-07 13:30,25,13:55,High,Dev,interventions,Copie location du site
+GEO-38,Task,GET /api/interventions (filtres statut/secteur),GEO-3,GEO-36,2025-01-07 13:59,25,14:24,High,Dev,interventions,—
+GEO-39,Task,GET /api/interventions/{id} (auteur/technicien affecté),GEO-3,GEO-36,2025-01-07 14:28,22,14:50,High,Dev,interventions,—
+GEO-40,Sub-task,Écriture atomique statut + historique création,GEO-3,GEO-37,2025-01-07 14:54,6,15:00,High,Dev,journal,—
+GEO-41,Story,Position & disponibilité technicien (US07),GEO-3,GEO-3,2025-01-07 15:04,60,16:04,High,Dev,tech,—
+GEO-42,Task,PATCH /api/techniciens/me/position,GEO-3,GEO-41,2025-01-07 15:04,25,15:29,High,Dev,tech,Point + timestamp
+GEO-43,Task,PATCH /api/techniciens/me/disponibilite,GEO-3,GEO-41,2025-01-07 15:33,22,15:55,High,Dev,tech,—
+GEO-44,Sub-task,Défaut indisponible à la création technicien,GEO-3,GEO-43,2025-01-07 15:59,5,16:04,Medium,Dev,tech,—
+GEO-45,Story,Recherche proximité $geoNear (US08),GEO-3,GEO-3,2025-01-07 16:08,82,17:30,High,Dev,geo,—
+GEO-46,Task,Pipeline $geoNear + maxDistance rayon,GEO-3,GEO-45,2025-01-07 16:08,30,16:38,High,Dev,geo,0.1–50 km
+GEO-47,Task,Exclusion affectées/en cours/terminées + limit 5,GEO-3,GEO-45,2025-01-07 16:42,22,17:04,High,Dev,geo,—
+GEO-48,Task,Conversion km + projection limitée,GEO-3,GEO-45,2025-01-07 17:08,22,17:30,High,Dev,geo,id/titre/site/secteur/distance
+GEO-49,Story,Prise en charge + cycle de vie (US09–US10),GEO-3,GEO-3,2025-01-08 09:30,90,11:00,High,Dev,workflow,—
+GEO-50,Task,PATCH /prise-en-charge (éligibilité + rayon + concurrence),GEO-3,GEO-49,2025-01-08 09:30,35,10:05,High,Dev,workflow,409 si conflit
+GEO-51,Task,PATCH /statut (en_cours puis terminee),GEO-3,GEO-49,2025-01-08 10:09,25,10:34,High,Dev,workflow,Clôture libère technicien
+GEO-52,Task,409 transitions invalides,GEO-3,GEO-49,2025-01-08 10:38,22,11:00,High,Dev,workflow,—
+GEO-53,Story,Journal / notes (US11–US12),GEO-3,GEO-3,2025-01-08 11:03,55,11:58,High,Dev,journal,—
+GEO-54,Task,POST /api/interventions/{id}/notes (1–1000 car.),GEO-3,GEO-53,2025-01-08 11:03,25,11:28,High,Dev,journal,Refus après clôture
+GEO-55,Task,Historique daté consultable après clôture,GEO-3,GEO-53,2025-01-08 11:32,26,11:58,High,Dev,journal,—
+GEO-56,Story,Statistiques client par secteur (US13),GEO-3,GEO-3,2025-01-08 13:30,60,14:30,High,Dev,stats,—
+GEO-57,Task,"Pipeline $match/$group/$avg/$project",GEO-3,GEO-56,2025-01-08 13:30,30,14:00,High,Dev,stats,Délai moyen min
+GEO-58,Task,Inclure secteurs inactifs + moyenne non renseignée,GEO-3,GEO-56,2025-01-08 14:04,26,14:30,High,Dev,stats,—
+GEO-59,Story,Tests unitaires (min 3),GEO-3,GEO-3,2025-01-08 14:34,86,16:00,High,QA,tests,Jest
+GEO-60,Task,Test prise en charge valide (statut+tech+historique),GEO-3,GEO-59,2025-01-08 14:34,25,14:59,High,QA,tests,—
+GEO-61,Task,Test paramétré indisponible/occupé,GEO-3,GEO-59,2025-01-08 15:03,22,15:25,High,QA,tests,—
+GEO-62,Task,Test clôture refusée au statut affecté,GEO-3,GEO-59,2025-01-08 15:29,22,15:51,High,QA,tests,—
+GEO-63,Sub-task,Config Jest + scripts npm test,GEO-3,GEO-59,2025-01-08 15:55,5,16:00,Medium,QA,tests,—
+GEO-64,Story,Frontend — Session & routing (US01),GEO-4,GEO-4,2025-01-08 16:04,80,17:24,High,Front,react,—
+GEO-65,Task,React Router + Context API session,GEO-4,GEO-64,2025-01-08 16:04,30,16:34,High,Front,react,2 espaces
+GEO-66,Task,Login/Logout + garde de routes par rôle,GEO-4,GEO-64,2025-01-08 16:38,30,17:08,High,Front,react,—
+GEO-67,Sub-task,Gestion états chargement/erreur/expiration,GEO-4,GEO-65,2025-01-08 17:12,12,17:24,Medium,Front,react,—
+GEO-68,Story,Frontend Client — Sites & signalements (US02–US06),GEO-4,GEO-4,2025-01-09 09:30,60,10:30,High,Front,react,—
+GEO-69,Task,Liste secteurs actifs + mes sites,GEO-4,GEO-68,2025-01-09 09:30,20,09:50,High,Front,react,—
+GEO-70,Task,Formulaire création site + carte Leaflet,GEO-4,GEO-68,2025-01-09 09:53,20,10:13,High,Front,react,—
+GEO-71,Task,"Signalement panne (site autorisé, secteur actif)",GEO-4,GEO-68,2025-01-09 10:16,14,10:30,High,Front,react,—
+GEO-72,Story,"Frontend Client — Suivi, journal & stats (US06/US11–US13)",GEO-4,GEO-4,2025-01-09 11:03,85,12:28,High,Front,react,—
+GEO-73,Task,Filtres statut+secteur + détail intervention,GEO-4,GEO-72,2025-01-09 11:03,25,11:28,High,Front,react,—
+GEO-74,Task,Ajout notes + historique daté,GEO-4,GEO-72,2025-01-09 11:32,22,11:54,High,Front,react,—
+GEO-75,Task,Tableau de bord stats par secteur/période,GEO-4,GEO-72,2025-01-09 11:58,22,12:20,High,Front,react,—
+GEO-76,Sub-task,États vides/chargement/erreurs,GEO-4,GEO-75,2025-01-09 12:24,4,12:28,Medium,Front,react,—
+GEO-77,Story,Frontend Technicien — Dispo & position (US07),GEO-5,GEO-5,2025-01-09 13:30,60,14:30,High,Front,react,—
+GEO-78,Task,Toggle disponibilité,GEO-5,GEO-77,2025-01-09 13:30,18,13:48,High,Front,react,—
+GEO-79,Task,Géolocalisation navigateur + fallback carte,GEO-5,GEO-77,2025-01-09 13:52,28,14:20,High,Front,react,—
+GEO-80,Sub-task,Affichage position + horodatage,GEO-5,GEO-79,2025-01-09 14:24,6,14:30,Medium,Front,react,—
+GEO-81,Story,Frontend Technicien — Recherche & prise en charge (US08–US09),GEO-5,GEO-5,2025-01-09 14:34,86,16:00,High,Front,react,—
+GEO-82,Task,Slider rayon 0.1–50 km + liste ≤5 triée,GEO-5,GEO-81,2025-01-09 14:34,28,15:02,High,Front,react,—
+GEO-83,Task,Marqueurs + distances sur carte Leaflet,GEO-5,GEO-81,2025-01-09 15:06,28,15:34,High,Front,react,—
+GEO-84,Task,Prise en charge + gestion 409/concurrence,GEO-5,GEO-81,2025-01-09 15:38,22,16:00,High,Front,react,—
+GEO-85,Story,Frontend Technicien — Suivi missions (US10–US12),GEO-5,GEO-5,2025-01-09 16:04,86,17:30,High,Front,react,—
+GEO-86,Task,Liste mes missions + détail,GEO-5,GEO-85,2025-01-09 16:04,28,16:32,High,Front,react,—
+GEO-87,Task,Boutons démarrer/terminer + notes,GEO-5,GEO-85,2025-01-09 16:36,28,17:04,High,Front,react,—
+GEO-88,Sub-task,Journal daté + confirmations,GEO-5,GEO-87,2025-01-09 17:08,22,17:30,Medium,Front,react,—
+GEO-89,Story,Intégration & tests manuels bout-en-bout,GEO-1,GEO-1,2025-01-10 09:30,60,10:30,High,QA,e2e,—
+GEO-90,Task,Parcours client complet,GEO-1,GEO-89,2025-01-10 09:30,28,09:58,High,QA,e2e,—
+GEO-91,Task,Parcours technicien complet,GEO-1,GEO-89,2025-01-10 10:02,28,10:30,High,QA,e2e,—
+GEO-92,Story,Recette agrégations sur jeu de données seed,GEO-1,GEO-1,2025-01-10 11:03,85,12:28,High,QA,recette,—
+GEO-93,Task,Vérifier tri distance/exclusion rayons/projection,GEO-1,GEO-92,2025-01-10 11:03,28,11:31,High,QA,recette,—
+GEO-94,Task,"Vérifier stats (3 total, moyenne 60 min)",GEO-1,GEO-92,2025-01-10 11:35,28,12:03,High,QA,recette,—
+GEO-95,Sub-task,Isolation données entre clients,GEO-1,GEO-94,2025-01-10 12:07,21,12:28,High,QA,recette,—
+GEO-96,Story,Documentation technique (README),GEO-2,GEO-2,2025-01-10 13:30,60,14:30,High,Dev,docs,—
+GEO-97,Task,Architecture + installation/config,GEO-2,GEO-96,2025-01-10 13:30,20,13:50,High,Dev,docs,—
+GEO-98,Task,Modèles + endpoints principaux,GEO-2,GEO-96,2025-01-10 13:53,18,14:11,High,Dev,docs,—
+GEO-99,Task,GeoJSON + 2dsphere + agrégations,GEO-2,GEO-96,2025-01-10 14:15,15,14:30,High,Dev,docs,—
+GEO-100,Story,Préparation démo & revue finale,GEO-1,GEO-1,2025-01-10 14:34,116,16:30,High,Team,demo,—
+GEO-101,Task,Dépendances externes + .env.example,GEO-2,GEO-96,2025-01-10 14:34,20,14:54,Medium,Dev,docs,—
+GEO-102,Task,Vérifier critères performance & code review,GEO-1,GEO-100,2025-01-10 14:58,30,15:28,High,Team,review,DRY/SRP/sécurité
+GEO-103,Task,Répétition démo (10 min) + scénarios examinateur,GEO-1,GEO-100,2025-01-10 15:32,30,16:02,High,Team,demo,—
+GEO-104,Sub-task,Checklist livrables (GitHub/JIRA/Figma/UML),GEO-2,GEO-100,2025-01-10 16:06,24,16:30,High,Team,demo,—
