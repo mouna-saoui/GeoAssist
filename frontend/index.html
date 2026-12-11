@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GeoAssist — Interventions techniques de proximité</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'primary': '#172B4D',
+              'on-primary': '#FFFFFF',
+              'primary-container': '#D7E2FF',
+              'on-primary-container': '#041B3C',
+              'secondary': '#2563EB',
+              'on-secondary': '#FFFFFF',
+              'secondary-container': '#DBE1FF',
+              'on-secondary-container': '#002A78',
+              'accent': '#0D9488',
+              'accent-dark': '#006A61',
+              'accent-container': '#CCFBF1',
+              'on-accent-container': '#003732',
+              'background': '#F5F7FB',
+              'on-background': '#172033',
+              'surface': '#FFFFFF',
+              'on-surface': '#172033',
+              'surface-container-low': '#F8FAFC',
+              'surface-container': '#F1F5F9',
+              'surface-container-high': '#E2E8F0',
+              'on-surface-variant': '#64748B',
+              'outline': '#94A3B8',
+              'outline-variant': '#E2E8F0',
+              'success': '#12883E',
+              'success-container': '#DCFCE7',
+              'on-success-container': '#005320',
+              'warning': '#A56A07',
+              'warning-container': '#FFEEDE',
+              'on-warning-container': '#653E00',
+              'danger': '#DC2626',
+              'on-danger': '#FFFFFF',
+              'danger-container': '#FFEDEA',
+              'on-danger-container': '#93000B',
+              'progress': '#7C3AED',
+              'progress-container': '#F3E8FF',
+              'on-progress-container': '#5B21B6',
+            },
+            borderRadius: {
+              'sm': '6px',
+              'DEFAULT': '8px',
+              'md': '12px',
+              'lg': '16px',
+              'xl': '20px',
+              'full': '9999px',
+            },
+            fontFamily: {
+              'display': ['"Inter"', 'sans-serif'],
+              'headline': ['"Inter"', 'sans-serif'],
+              'title': ['"Inter"', 'sans-serif'],
+              'body': ['"Inter"', 'sans-serif'],
+              'label': ['"Inter"', 'sans-serif'],
+              'mono': ['"Red Hat Mono"', 'monospace'],
+            },
+            fontSize: {
+              'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.75px', fontWeight: '700' }],
+              'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.5px', fontWeight: '700' }],
+              'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.4px', fontWeight: '700' }],
+              'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '600' }],
+              'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+              'title-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+              'title-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+              'title-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '600' }],
+              'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+              'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+              'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+              'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+              'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '500' }],
+              'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '600' }],
+              'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+              'mono-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+            },
+          },
+        },
+      };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Red+Hat+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+  </head>
+  <body class="bg-background text-on-surface font-body antialiased">
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
